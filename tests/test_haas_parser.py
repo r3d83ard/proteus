@@ -1,4 +1,4 @@
-from cnc_tool_manager.parsers.haas import HaasParser
+from proteus.parsers.haas import HaasParser
 
 
 def test_haas_parser_extracts_core_fields() -> None:

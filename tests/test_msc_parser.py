@@ -1,7 +1,7 @@
 import pytest
 
-from cnc_tool_manager.parsers import ParserBlockedError
-from cnc_tool_manager.parsers.msc import MscParser
+from proteus.parsers import ParserBlockedError
+from proteus.parsers.msc import MscParser
 
 
 def test_msc_parser_extracts_core_fields() -> None:

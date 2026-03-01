@@ -1,8 +1,8 @@
 from __future__ import annotations
 
-from cnc_tool_manager.fetcher import HttpFetcher
-from cnc_tool_manager.models import ToolRecord
-from cnc_tool_manager.parsers import HaasParser, MscParser, ParserError, ToolParser
+from proteus.fetcher import HttpFetcher
+from proteus.models import ToolRecord
+from proteus.parsers import HaasParser, MscParser, ParserError, ToolParser
 
 
 PARSERS: tuple[ToolParser, ...] = (HaasParser(), MscParser())

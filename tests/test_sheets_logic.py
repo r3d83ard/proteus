@@ -1,5 +1,5 @@
-from cnc_tool_manager.models import ToolRecord
-from cnc_tool_manager.sheets import find_matching_row_index, tool_row_from_record
+from proteus.models import ToolRecord
+from proteus.sheets import find_matching_row_index, tool_row_from_record
 
 
 def test_find_matching_row_index_matches_vendor_and_part_number() -> None:

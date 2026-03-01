@@ -4,7 +4,7 @@ import json
 from collections.abc import Mapping
 from datetime import datetime, timezone
 
-from cnc_tool_manager.models import ToolRecord
+from proteus.models import ToolRecord
 
 TOOL_HEADERS = [
     "vendor",

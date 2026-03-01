@@ -1,6 +1,6 @@
-# CNC Tool Manager (CLI)
+# Proteus
 
-Command-line tool for CNC shops that:
+Proteus is a command-line tool manager for CNC shops that:
 - Parses tool product links from supported vendors (`haastooling.com`, `mscdirect.com`)
 - Extracts normalized fields like `LOC`, `OAL`, `flute_count`, `part_number`, `angles`, and raw specs
 - Upserts records into a Google Sheet
@@ -38,13 +38,13 @@ export GOOGLE_APPLICATION_CREDENTIALS="/absolute/path/service-account.json"
 
 Parse URL(s) only (no write):
 ```bash
-cnc-tool-manager parse https://www.haastooling.com/p/03-0056
-cnc-tool-manager parse https://www.mscdirect.com/product/details/09137639
+proteus parse https://www.haastooling.com/p/03-0056
+proteus parse https://www.mscdirect.com/product/details/09137639
 ```
 
 Sync URL(s) into Google Sheets:
 ```bash
-cnc-tool-manager sync \
+proteus sync \
   --sheet-id "$GOOGLE_SHEET_ID" \
   --credentials "$GOOGLE_APPLICATION_CREDENTIALS" \
   --worksheet "Tools" \
@@ -55,12 +55,12 @@ cnc-tool-manager sync \
 
 Read URLs from a file:
 ```bash
-cnc-tool-manager sync --url-file urls.txt --qty 2
+proteus sync --url-file urls.txt --qty 2
 ```
 
 Dry run (parse but do not write):
 ```bash
-cnc-tool-manager sync --dry-run https://www.haastooling.com/p/03-0056
+proteus sync --dry-run https://www.haastooling.com/p/03-0056
 ```
 
 ## Spreadsheet Deduplication Rule

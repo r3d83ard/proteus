@@ -4,10 +4,10 @@ import re
 
 from bs4 import BeautifulSoup
 
-from cnc_tool_manager.models import ToolRecord
-from cnc_tool_manager.parsers.common import extract_key_value_specs
-from cnc_tool_manager.parsers.parser_base import ToolParser
-from cnc_tool_manager.utils import clean_text, first_non_empty, load_json_ld_objects, part_number_from_url, pick_spec
+from proteus.models import ToolRecord
+from proteus.parsers.common import extract_key_value_specs
+from proteus.parsers.parser_base import ToolParser
+from proteus.utils import clean_text, first_non_empty, load_json_ld_objects, part_number_from_url, pick_spec
 
 
 class HaasParser(ToolParser):

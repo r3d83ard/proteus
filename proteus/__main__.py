@@ -1,4 +1,4 @@
-from cnc_tool_manager.cli import main
+from proteus.cli import main
 
 
 if __name__ == "__main__":

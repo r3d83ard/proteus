@@ -9,7 +9,7 @@ from pathlib import Path
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="cnc-tool-manager",
+        prog="proteus",
         description="Parse CNC tooling links (Haas/MSC) and sync to Google Sheets.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -42,10 +42,10 @@ def main() -> None:
     parser = build_parser()
     args = parser.parse_args()
     try:
-        from cnc_tool_manager.fetcher import FetchError
-        from cnc_tool_manager.parser_router import parse_tool_url
-        from cnc_tool_manager.parsers import ParserBlockedError, ParserError
-        from cnc_tool_manager.sheets import SheetError, ToolSheetManager
+        from proteus.fetcher import FetchError
+        from proteus.parser_router import parse_tool_url
+        from proteus.parsers import ParserBlockedError, ParserError
+        from proteus.sheets import SheetError, ToolSheetManager
     except ModuleNotFoundError as exc:
         print(
             f"[error] Missing dependency: {exc}. Install with `pip install -e .`",

@@ -3,7 +3,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from urllib.parse import urlparse
 
-from cnc_tool_manager.models import ToolRecord
+from proteus.models import ToolRecord
 
 
 class ParserError(RuntimeError):

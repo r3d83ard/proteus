@@ -4,7 +4,7 @@ from collections import Counter
 
 from bs4 import BeautifulSoup
 
-from cnc_tool_manager.utils import clean_text
+from proteus.utils import clean_text
 
 
 NOISE_KEYS = {
