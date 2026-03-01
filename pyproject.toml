@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cnc-tool-manager"
+version = "0.1.0"
+description = "CLI tool manager for CNC shops that parses vendor URLs and syncs Google Sheets inventory."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "beautifulsoup4>=4.12.0",
+  "google-auth>=2.27.0",
+  "gspread>=6.0.0",
+  "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+cnc-tool-manager = "cnc_tool_manager.cli:main"
+
+[tool.setuptools]
+packages = ["cnc_tool_manager", "cnc_tool_manager.parsers"]
